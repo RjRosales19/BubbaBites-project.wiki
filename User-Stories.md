@@ -1,5 +1,6 @@
 [User Stories](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#user-stories)
 [Users](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#users)
+
 [Sign Up](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#sign-up)
 
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
