@@ -1,3 +1,8 @@
+## Likes
+- Users should be able to view the likes on a song.
+- Users should be able to like a song.
+- Users should be able to unlike a song.
+
 ## Playlists
 - Users should be able to view all of their playlists.
 - Users should be able to add a song to one of their playlists.
