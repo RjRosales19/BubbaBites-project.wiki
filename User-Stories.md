@@ -1,7 +1,7 @@
-[User Stories](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#user-stories)
-[Users](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#users)
+[User Stories]
+##[Users]
 
-##[Sign Up](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#sign-up)
+##[Sign Up]
 
 -As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
@@ -39,63 +39,65 @@ While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
 
-##[1. FauxTweets](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#1-fauxtweets)
 
-##[Create FauxTweets](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#create-fauxtweets)
-As a logged in user, I want to be able to post new FauxTweets.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
+##[1. Restaurants]
 
-##[Viewing FauxTweets](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#viewing-fauxtweets)
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
+##[Create Restaurant]
+* As a logged in user, I want to be able to create a new Restaurant.
+ * When I'm on the /new-restaurant page:
+  * I can create and submit a new Restaurant.
+    * In order to attract hungry customers
 
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted FauxTweets.
-So that I can read and interact with the thoughts and memes of my friends.
-As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
+##[Viewing Restaurants]
+* As a logged in or logged out user, I want to be able to view a selection of restaurants
 
-When I'm on the /fauxtweets/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+ * When I'm on the /restaurants page:
+  * I can view the 6 nearest restaurants.
+   * In order to decide what type of food I'm craving...
 
-##[Updating FauxTweets](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#updating-fauxtweets)
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
+* As a logged in or logged out user, I want to be able to view a specific Restaurant and its associated Menu Items and Reviews.
 
+ * When I'm on the /restaurants/:id page:
+  * I can view the content of the Restaurant, as well as the associated Menu Items and Reviews.
+   * In order to satisfy my hunger, I can add Menu Items to my Shopping Cart, and create an an awesome review for the restaurant.
 
-##[Deleting FauxTweets](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#deleting-fauxtweets)
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+##[Updating Restaurant]
+* As a logged in user and owner, I want to be able to edit my Restaurant by clicking an Edit button
+ * When I'm on the /restaurants/:id/edit:
+  * I can click "Edit" to make permanent changes to the Restaurant I own.
+   * In order to fix errors I have created in my restaurant
 
-##[2. Comments](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#2-comments)
+##[Deleting Restaurant]
+* As a logged in user and owner, I want to be able to delete my Restaurant by clicking a Delete button
+ * When I'm on the /restaurant/:id:
+  * I can click "Delete" to permanently delete a Restaurant I have created
+   * So that when it's not attracting customers, I can remove it.
 
-##[Create Comments](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#create-comments)
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
+##[2. Reviews]
 
-##[Viewing Comments](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#viewing-comments)
+##[Create Reviews]
+* As a logged in user, I want to be able to post new Reviews.
+ * When I'm on the /restaurants/:id page:
+  * I should be able to click on the "create a Review" button.
+   * I can write and submit a new review for a Restaurant.
+    * So that I can share my thoughts and rating about the food from the restaurant.
 
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
+##[Viewing Reviews]
 
-##[Updating Comments](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#updating-comments)
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
+* As a logged in or logged out user, I want to be able to view a selection of the most recent reviews on a Restaurant.
+ * When I'm on the /restaurants/:id page:
+  * I can view the most recent created reviews.
+   * So that I can see what the other customers think about the restaurant.
 
-##[Deleting Comments](https://github.com/crespohector/welcome-to-mod-7/wiki/User-Stories#deleting-comments)
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+##[Updating Reviews]
+
+* As a logged in user and owner, I want to be able to edit my review by clicking an Edit button
+ * When I'm on the /reviews/:id:
+  * I can click "Edit" to make permanent changes to a review that I have created
+   * In order to fix any errors, I have reviewed when I was hungry.
+
+##[Deleting Reviews]
+* As a logged in user and owner, I want to be able to delete my reviews by clicking a Delete button
+  * When I'm on the /reviews/:id
+   * I can click "Delete" to permanently delete a review I created
+    * In order to delete, any bad reviews I have given when I was hangry.
