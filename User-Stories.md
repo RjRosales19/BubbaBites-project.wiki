@@ -78,7 +78,7 @@
 
 ## Deleting Restaurant
 * As a logged in user and owner, I want to be able to delete my Restaurant by clicking a Delete button
- * When I'm on the /restaurant/:id:
+ * When I'm on the /restaurant/:id :
   * I can click "Delete" to permanently delete a Restaurant I have created
    * So that when it's not attracting customers, I can remove it.
 
