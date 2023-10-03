@@ -76,8 +76,8 @@
 * As a logged in user, I want to be able to post new Reviews.
   * When I'm on the /restaurants/:id page:
     * I should be able to click on the "create a Review" button.
-      * I can write and submit a new review for a Restaurant.
-        * So that I can share my thoughts and rating about the food from the restaurant.
+    * I can write and submit a new review for a Restaurant.
+    * So that I can share my thoughts and rating about the food from the restaurant.
 
 ## Viewing Reviews
 
