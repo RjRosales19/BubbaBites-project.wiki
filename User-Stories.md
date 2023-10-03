@@ -67,17 +67,17 @@
 ## Deleting Restaurant
 * As a logged in user and owner, I want to be able to delete my Restaurant by clicking a Delete button
   * When I'm on the /restaurant/:id :
-   * I can click "Delete" to permanently delete a Restaurant I have created
-     * So that when it's not attracting customers, I can remove it.
+    * I can click "Delete" to permanently delete a Restaurant I have created
+      * So that when it's not attracting customers, I can remove it.
 
 ## 2. Reviews
 
 ## Create Reviews
 * As a logged in user, I want to be able to post new Reviews.
   * When I'm on the /restaurants/:id page:
-   * I should be able to click on the "create a Review" button.
-     * I can write and submit a new review for a Restaurant.
-       * So that I can share my thoughts and rating about the food from the restaurant.
+    * I should be able to click on the "create a Review" button.
+      * I can write and submit a new review for a Restaurant.
+        * So that I can share my thoughts and rating about the food from the restaurant.
 
 ## Viewing Reviews
 
