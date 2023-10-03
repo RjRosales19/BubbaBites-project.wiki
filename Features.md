@@ -1,11 +1,11 @@
-## Songs
-- Users should be able to view all Songs.
-- Users should be able to upload songs.
-- Users should be able to update their uploaded songs.
-- Users should be able to delete their uploaded songs.
+## Restaurants
+- Users should be able to view all restaurants for delivery
+- Users should be able to create a restaurant.
+- Users should be able to update their restaurant(s).
+- Users should be able to delete their restaurant(s).
 
-## Comments
-- Users should be able to view all comments on a song.
-- Users should be able to add a comment to a song.
-- Users should be able to update their comment on a song.
-- Users should be able to remove their comments from a song.
+## Reviews
+- Users should be able to view all reviews on a restaurant.
+- Users should be able to create a review for a restaurant.
+- Users should be able to update their review for a restaurant.
+- Users should be able to delete their review from a restaurant.
