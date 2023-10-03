@@ -101,12 +101,12 @@
 ## Updating Reviews
 
 * As a logged in user and owner, I want to be able to edit my review by clicking an Edit button
- * When I'm on the /reviews/:id:
+ * When I'm on the /reviews/:id :
   * I can click "Edit" to make permanent changes to a review that I have created
    * In order to fix any errors, I have reviewed when I was hungry.
 
 ## Deleting Reviews
 * As a logged in user and owner, I want to be able to delete my reviews by clicking a Delete button
-  * When I'm on the /reviews/:id
+  * When I'm on the /reviews/:id :
    * I can click "Delete" to permanently delete a review I created
     * In order to delete, any bad reviews I have given when I was hangry.
