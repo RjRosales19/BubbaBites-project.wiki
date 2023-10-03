@@ -1,1 +1,1 @@
-Welcome to the TuneWave-project wiki!
+Welcome to the BubbaBites-project wiki!
