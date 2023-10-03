@@ -16,7 +16,7 @@
 ![image](https://github.com/RjRosales19/BubbaBites-project/assets/127966649/c32c4929-c2b0-45f2-a2dc-6cc5c0af52a4)
 
 ## Create/Update Restaurant
-![image](https://github.com/RjRosales19/BubbaBites-project/assets/127966649/69096779-ee37-4715-b879-e608ae468035)
+![image](https://github.com/RjRosales19/BubbaBites-project/assets/127966649/ba803aec-6550-494a-ad0e-76a31844b551)
 
 ## Create/Update Review
 ![image](https://github.com/RjRosales19/BubbaBites-project/assets/127966649/e8174fe1-cc81-46e4-accc-2a38ff0a15c1)
